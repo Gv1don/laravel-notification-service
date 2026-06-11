@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+/storage/logs/*
+.env
+.phpunit.result.cache
+*.log
+.DS_Store
